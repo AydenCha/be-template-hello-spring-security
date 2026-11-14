@@ -9,10 +9,10 @@
 
   <body>
     <div class="container-lg">
-      <div th:replace="fragments/header::header"></div>
+      <div th:replace="~{fragments/header::header}"></div>
       <hr>
 
-      <div th:replace="fragments/menu::menu"></div>
+      <div th:replace="~{fragments/menu::menu}"></div>
       <hr>
 
       <div align="center" layout:fragment="content">
@@ -20,7 +20,7 @@
       </div>
       <hr/>
 
-      <div th:replace="fragments/footer::footer"></div>
+      <div th:replace="~{fragments/footer::footer}"></div>
       <hr>
     </div>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
